@@ -13,7 +13,7 @@ import kamiMedium from "../assets/kami/kami-medium.png";
 import kamiPro from "../assets/kami/kami-pro.png";
 
 // Samurai Assets
-import samuraiHero from "../assets/samurai/samurai-hero.png";
+// import samuraiHero from "../assets/samurai/samurai-hero.png";
 import samuraiHonor from "../assets/samurai/samurai-honor.png";
 import samuraiDiscipline from "../assets/samurai/samurai-discipline.png";
 import samuraiRespect from "../assets/samurai/samurai-respect.png";

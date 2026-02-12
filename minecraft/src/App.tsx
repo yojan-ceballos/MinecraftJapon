@@ -3,7 +3,7 @@ import { CssBaseline, Box } from '@mui/material';
 
 // Import Pages
 import Home from './Pages/Home/Home';
-import Strimers from './Pages/strimers/Strimers';
+import Strimers from './Pages/Strimers/Strimers';
 import RangoSamurai from './Pages/Rangos/RangoSamurai';
 import RangoKami from './Pages/Rangos/RangoKami';
 import RangoDaimyo from './Pages/Rangos/RangoDaimyo';
